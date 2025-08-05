@@ -7,46 +7,6 @@ Welcome to the official documentation Wiki for **marchat**, a minimalist termina
 
 ---
 
-## Contents
-
-### [Introduction](#introduction)  
-Learn what marchat is, who it’s for, and why it exists.
-
-### [Getting Started](#getting-started)  
-Quick instructions on installing and running marchat, including prebuilt binaries and building from source.
-
-### [Features Overview](#features-overview)  
-An outline of marchat’s core features like terminal UI, end-to-end encryption, plugins, file sharing, and admin controls.
-
-### [Usage Guide](#usage-guide)  
-How to use marchat day-to-day: sending messages, commands, file sharing, encryption keys, and admin commands.
-
-### [Configuration](#configuration)  
-Details on environment variables, `.env` files, legacy JSON config, and command-line flags.
-
-### [Admin Mode & Security](#admin-mode--security)  
-Guide to privileged commands, IP logging, ban management, and best security practices.
-
-### [Plugin Ecosystem](#plugin-ecosystem)  
-Information about the plugin architecture, plugin store, development SDK, and managing plugins.
-
-### [Docker & Deployment](#docker--deployment)  
-How to run marchat with Docker, including security improvements, user permissions, and environment setup.
-
-### [Troubleshooting](#troubleshooting)  
-Common issues and how to resolve them.
-
-### [Contributing](#contributing)  
-How to contribute code, report issues, join discussions, and community guidelines.
-
-### [Roadmap & Future Plans](#roadmap--future-plans)  
-What’s next for marchat and long-term goals.
-
-### [License & Support](#license--support)  
-License terms and information about commercial plugins and support.
-
----
-
 ## Introduction
 
 **marchat** is a minimalist terminal-based group chat app designed for secure, private, real-time communication. It supports optional end-to-end encryption, a plugin ecosystem, small file sharing, and a modern TUI experience—all running on a lightweight SQLite backend.
