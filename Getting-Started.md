@@ -1,5 +1,3 @@
-# Getting Started
-
 Welcome to the **marchat** Getting Started guide. This page helps you quickly install, configure, and run marchat’s server and client so you can start chatting in your terminal.
 
 ---
