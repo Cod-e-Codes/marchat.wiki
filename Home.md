@@ -1,5 +1,8 @@
 # marchat Wiki
 
+> [!NOTE] This wiki is currently a Work In Progress.  
+> Content and structure may change frequently. Your feedback and contributions are welcome!
+
 Welcome to the official documentation Wiki for **marchat**, a minimalist terminal-based group chat app focused on privacy, extensibility, and real-time collaboration.
 
 ---
